@@ -1,0 +1,25 @@
+{
+  "free_only_confirmed": false,
+  "quota_confirmation": "",
+  "max_attempts": 3,
+  "models": {
+    "gemini": {
+      "id": "",
+      "temperature_unavailable": null,
+      "limits": {"rpm": 15, "rpd": 500, "tpm": null, "tpd": null},
+      "reasoning": {}
+    },
+    "qwen": {
+      "id": "qwen/qwen3.8-27b",
+      "temperature_unavailable": null,
+      "limits": {"rpm": 30, "rpd": 1000, "tpm": 8000, "tpd": 200000},
+      "reasoning": {}
+    },
+    "judge": {
+      "id": "openai/gpt-oss-120b",
+      "temperature_unavailable": null,
+      "limits": {"rpm": 30, "rpd": 1000, "tpm": 8000, "tpd": 200000},
+      "reasoning": {}
+    }
+  }
+}

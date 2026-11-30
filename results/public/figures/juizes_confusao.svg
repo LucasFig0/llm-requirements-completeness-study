@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" width="440" height="374" viewBox="0 0 440 374">
+<title id="title">Concordância entre juízes</title>
+<style>text{font:15px Arial,sans-serif;fill:#182536}.title{font-weight:bold;font-size:21px}.foot{font-size:13px}.light{fill:#fff;font-weight:bold}</style>
+<rect width="440" height="374" fill="white"/>
+<text x="24" y="31" text-anchor="start" class="title">Concordância entre juízes</text>
+<text x="208" y="60" text-anchor="middle" class="">Variantes</text>
+<text x="208" y="83" text-anchor="middle" class="foot">Cerebras</text>
+<text x="22" y="96" text-anchor="start" class="foot">Groq</text>
+<text x="130.0" y="100" text-anchor="middle" class="">B1</text>
+<text x="95" y="135.2" text-anchor="end" class="">B1</text>
+<text x="182.0" y="100" text-anchor="middle" class="">B2</text>
+<text x="95" y="187.2" text-anchor="end" class="">B2</text>
+<text x="234.0" y="100" text-anchor="middle" class="">B3</text>
+<text x="95" y="239.20000000000002" text-anchor="end" class="">B3</text>
+<text x="286.0" y="100" text-anchor="middle" class="">B4</text>
+<text x="95" y="291.20000000000005" text-anchor="end" class="">B4</text>
+<rect x="104" y="112" width="50" height="50" fill="#286797" opacity="1.0"/>
+<text x="130.0" y="143.2" text-anchor="middle" class="light">54</text>
+<rect x="156" y="112" width="50" height="50" fill="#A63846" opacity="0.10685185185185185"/>
+<text x="182.0" y="143.2" text-anchor="middle" class="">1</text>
+<rect x="208" y="112" width="50" height="50" fill="#A63846" opacity="0.09"/>
+<text x="234.0" y="143.2" text-anchor="middle" class="">0</text>
+<rect x="260" y="112" width="50" height="50" fill="#A63846" opacity="0.10685185185185185"/>
+<text x="286.0" y="143.2" text-anchor="middle" class="">1</text>
+<rect x="104" y="164" width="50" height="50" fill="#A63846" opacity="0.09"/>
+<text x="130.0" y="195.2" text-anchor="middle" class="">0</text>
+<rect x="156" y="164" width="50" height="50" fill="#286797" opacity="0.17425925925925925"/>
+<text x="182.0" y="195.2" text-anchor="middle" class="">5</text>
+<rect x="208" y="164" width="50" height="50" fill="#A63846" opacity="0.1237037037037037"/>
+<text x="234.0" y="195.2" text-anchor="middle" class="">2</text>
+<rect x="260" y="164" width="50" height="50" fill="#A63846" opacity="0.09"/>
+<text x="286.0" y="195.2" text-anchor="middle" class="">0</text>
+<rect x="104" y="216" width="50" height="50" fill="#A63846" opacity="0.09"/>
+<text x="130.0" y="247.2" text-anchor="middle" class="">0</text>
+<rect x="156" y="216" width="50" height="50" fill="#A63846" opacity="0.09"/>
+<text x="182.0" y="247.2" text-anchor="middle" class="">0</text>
+<rect x="208" y="216" width="50" height="50" fill="#286797" opacity="0.1237037037037037"/>
+<text x="234.0" y="247.2" text-anchor="middle" class="">2</text>
+<rect x="260" y="216" width="50" height="50" fill="#A63846" opacity="0.10685185185185185"/>
+<text x="286.0" y="247.2" text-anchor="middle" class="">1</text>
+<rect x="104" y="268" width="50" height="50" fill="#A63846" opacity="0.10685185185185185"/>
+<text x="130.0" y="299.2" text-anchor="middle" class="">1</text>
+<rect x="156" y="268" width="50" height="50" fill="#A63846" opacity="0.09"/>
+<text x="182.0" y="299.2" text-anchor="middle" class="">0</text>
+<rect x="208" y="268" width="50" height="50" fill="#A63846" opacity="0.09"/>
+<text x="234.0" y="299.2" text-anchor="middle" class="">0</text>
+<rect x="260" y="268" width="50" height="50" fill="#286797" opacity="0.22481481481481483"/>
+<text x="286.0" y="299.2" text-anchor="middle" class="">8</text>
+<text x="104" y="349" text-anchor="start" class="">n=75 pares</text>
+</svg>

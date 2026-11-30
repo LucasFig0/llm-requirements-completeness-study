@@ -1,0 +1,4 @@
+# Python 3.12. O Gemini usa a API REST oficial.
+groq==1.7.0
+httpx==0.29.0
+openai-harmony==0.0.8

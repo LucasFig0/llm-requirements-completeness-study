@@ -1,0 +1,7 @@
+* text=auto
+# Frozen files are hashed as bytes. Preserve any authorized copies exactly.
+/PROMPTS.md -text
+/METHODOLOGY.md -text
+/corpus_variantes_V7.md -text
+/data/corpus.jsonl -text
+/results/public/** text eol=lf

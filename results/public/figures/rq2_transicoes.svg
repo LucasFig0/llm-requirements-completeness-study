@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" width="800" height="374" viewBox="0 0 800 374">
+<title id="title">RQ2 · Transições entre rodadas</title>
+<style>text{font:15px Arial,sans-serif;fill:#182536}.title{font-weight:bold;font-size:21px}.foot{font-size:13px}.light{fill:#fff;font-weight:bold}</style>
+<rect width="800" height="374" fill="white"/>
+<text x="24" y="31" text-anchor="start" class="title">RQ2 · Transições entre rodadas</text>
+<text x="208" y="60" text-anchor="middle" class="">Gemini</text>
+<text x="208" y="83" text-anchor="middle" class="foot">Rodada 2</text>
+<text x="22" y="96" text-anchor="start" class="foot">Rodada 1</text>
+<text x="130.0" y="100" text-anchor="middle" class="">B1</text>
+<text x="95" y="135.2" text-anchor="end" class="">B1</text>
+<text x="182.0" y="100" text-anchor="middle" class="">B2</text>
+<text x="95" y="187.2" text-anchor="end" class="">B2</text>
+<text x="234.0" y="100" text-anchor="middle" class="">B3</text>
+<text x="95" y="239.20000000000002" text-anchor="end" class="">B3</text>
+<text x="286.0" y="100" text-anchor="middle" class="">B4</text>
+<text x="95" y="291.20000000000005" text-anchor="end" class="">B4</text>
+<rect x="104" y="112" width="50" height="50" fill="#286797" opacity="0.88625"/>
+<text x="130.0" y="143.2" text-anchor="middle" class="light">14</text>
+<rect x="156" y="112" width="50" height="50" fill="#A63846" opacity="0.09"/>
+<text x="182.0" y="143.2" text-anchor="middle" class="">0</text>
+<rect x="208" y="112" width="50" height="50" fill="#A63846" opacity="0.09"/>
+<text x="234.0" y="143.2" text-anchor="middle" class="">0</text>
+<rect x="260" y="112" width="50" height="50" fill="#A63846" opacity="0.260625"/>
+<text x="286.0" y="143.2" text-anchor="middle" class="">3</text>
+<rect x="104" y="164" width="50" height="50" fill="#A63846" opacity="0.09"/>
+<text x="130.0" y="195.2" text-anchor="middle" class="">0</text>
+<rect x="156" y="164" width="50" height="50" fill="#286797" opacity="0.09"/>
+<text x="182.0" y="195.2" text-anchor="middle" class="">0</text>
+<rect x="208" y="164" width="50" height="50" fill="#A63846" opacity="0.146875"/>
+<text x="234.0" y="195.2" text-anchor="middle" class="">1</text>
+<rect x="260" y="164" width="50" height="50" fill="#A63846" opacity="0.146875"/>
+<text x="286.0" y="195.2" text-anchor="middle" class="">1</text>
+<rect x="104" y="216" width="50" height="50" fill="#A63846" opacity="0.09"/>
+<text x="130.0" y="247.2" text-anchor="middle" class="">0</text>
+<rect x="156" y="216" width="50" height="50" fill="#A63846" opacity="0.09"/>
+<text x="182.0" y="247.2" text-anchor="middle" class="">0</text>
+<rect x="208" y="216" width="50" height="50" fill="#286797" opacity="0.09"/>
+<text x="234.0" y="247.2" text-anchor="middle" class="">0</text>
+<rect x="260" y="216" width="50" height="50" fill="#A63846" opacity="0.09"/>
+<text x="286.0" y="247.2" text-anchor="middle" class="">0</text>
+<rect x="104" y="268" width="50" height="50" fill="#A63846" opacity="0.146875"/>
+<text x="130.0" y="299.2" text-anchor="middle" class="">1</text>
+<rect x="156" y="268" width="50" height="50" fill="#A63846" opacity="0.09"/>
+<text x="182.0" y="299.2" text-anchor="middle" class="">0</text>
+<rect x="208" y="268" width="50" height="50" fill="#A63846" opacity="0.146875"/>
+<text x="234.0" y="299.2" text-anchor="middle" class="">1</text>
+<rect x="260" y="268" width="50" height="50" fill="#286797" opacity="0.20375"/>
+<text x="286.0" y="299.2" text-anchor="middle" class="">2</text>
+<text x="104" y="349" text-anchor="start" class="">n=23 pares</text>
+<text x="568" y="60" text-anchor="middle" class="">Qwen</text>
+<text x="568" y="83" text-anchor="middle" class="foot">Rodada 2</text>
+<text x="382" y="96" text-anchor="start" class="foot">Rodada 1</text>
+<text x="490.0" y="100" text-anchor="middle" class="">B1</text>
+<text x="455" y="135.2" text-anchor="end" class="">B1</text>
+<text x="542.0" y="100" text-anchor="middle" class="">B2</text>
+<text x="455" y="187.2" text-anchor="end" class="">B2</text>
+<text x="594.0" y="100" text-anchor="middle" class="">B3</text>
+<text x="455" y="239.20000000000002" text-anchor="end" class="">B3</text>
+<text x="646.0" y="100" text-anchor="middle" class="">B4</text>
+<text x="455" y="291.20000000000005" text-anchor="end" class="">B4</text>
+<rect x="464" y="112" width="50" height="50" fill="#286797" opacity="1.0"/>
+<text x="490.0" y="143.2" text-anchor="middle" class="light">16</text>
+<rect x="516" y="112" width="50" height="50" fill="#A63846" opacity="0.09"/>
+<text x="542.0" y="143.2" text-anchor="middle" class="">0</text>
+<rect x="568" y="112" width="50" height="50" fill="#A63846" opacity="0.09"/>
+<text x="594.0" y="143.2" text-anchor="middle" class="">0</text>
+<rect x="620" y="112" width="50" height="50" fill="#A63846" opacity="0.146875"/>
+<text x="646.0" y="143.2" text-anchor="middle" class="">1</text>
+<rect x="464" y="164" width="50" height="50" fill="#A63846" opacity="0.09"/>
+<text x="490.0" y="195.2" text-anchor="middle" class="">0</text>
+<rect x="516" y="164" width="50" height="50" fill="#286797" opacity="0.20375"/>
+<text x="542.0" y="195.2" text-anchor="middle" class="">2</text>
+<rect x="568" y="164" width="50" height="50" fill="#A63846" opacity="0.146875"/>
+<text x="594.0" y="195.2" text-anchor="middle" class="">1</text>
+<rect x="620" y="164" width="50" height="50" fill="#A63846" opacity="0.09"/>
+<text x="646.0" y="195.2" text-anchor="middle" class="">0</text>
+<rect x="464" y="216" width="50" height="50" fill="#A63846" opacity="0.09"/>
+<text x="490.0" y="247.2" text-anchor="middle" class="">0</text>
+<rect x="516" y="216" width="50" height="50" fill="#A63846" opacity="0.09"/>
+<text x="542.0" y="247.2" text-anchor="middle" class="">0</text>
+<rect x="568" y="216" width="50" height="50" fill="#286797" opacity="0.09"/>
+<text x="594.0" y="247.2" text-anchor="middle" class="">0</text>
+<rect x="620" y="216" width="50" height="50" fill="#A63846" opacity="0.09"/>
+<text x="646.0" y="247.2" text-anchor="middle" class="">0</text>
+<rect x="464" y="268" width="50" height="50" fill="#A63846" opacity="0.09"/>
+<text x="490.0" y="299.2" text-anchor="middle" class="">0</text>
+<rect x="516" y="268" width="50" height="50" fill="#A63846" opacity="0.09"/>
+<text x="542.0" y="299.2" text-anchor="middle" class="">0</text>
+<rect x="568" y="268" width="50" height="50" fill="#A63846" opacity="0.146875"/>
+<text x="594.0" y="299.2" text-anchor="middle" class="">1</text>
+<rect x="620" y="268" width="50" height="50" fill="#286797" opacity="0.20375"/>
+<text x="646.0" y="299.2" text-anchor="middle" class="">2</text>
+<text x="464" y="349" text-anchor="start" class="">n=23 pares</text>
+</svg>

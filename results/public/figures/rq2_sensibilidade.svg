@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" width="724" height="470" viewBox="0 0 724 470">
+<title id="title">RQ2 · Consistência e sensibilidade às sinalizações</title>
+<style>text{font:15px Arial,sans-serif;fill:#182536}.title{font-weight:bold;font-size:21px}.foot{font-size:13px}.light{fill:#fff;font-weight:bold}</style>
+<rect width="724" height="470" fill="white"/>
+<text x="24" y="31" text-anchor="start" class="title">RQ2 · Consistência e sensibilidade às sinalizações</text>
+<text x="24" y="92" text-anchor="start" class="">Gemini · Todas</text>
+<rect x="181" y="78" width="145" height="15" fill="#F0F4F7" opacity="1"/>
+<rect x="181" y="78" width="100.8695652173913" height="15" fill="#184976" opacity="1"/>
+<text x="334" y="92" text-anchor="start" class="">16/23</text>
+<rect x="481" y="78" width="145" height="15" fill="#F0F4F7" opacity="1"/>
+<rect x="481" y="78" width="145.0" height="15" fill="#188076" opacity="1"/>
+<text x="634" y="92" text-anchor="start" class="">4/4</text>
+<text x="24" y="128" text-anchor="start" class="">Gemini · C1</text>
+<rect x="181" y="114" width="145" height="15" fill="#F0F4F7" opacity="1"/>
+<rect x="181" y="114" width="87.0" height="15" fill="#184976" opacity="1"/>
+<text x="334" y="128" text-anchor="start" class="">3/5</text>
+<rect x="481" y="114" width="145" height="15" fill="#F0F4F7" opacity="1"/>
+<text x="634" y="128" text-anchor="start" class="">NA</text>
+<text x="24" y="164" text-anchor="start" class="">Gemini · C2</text>
+<rect x="181" y="150" width="145" height="15" fill="#F0F4F7" opacity="1"/>
+<rect x="181" y="150" width="72.5" height="15" fill="#184976" opacity="1"/>
+<text x="334" y="164" text-anchor="start" class="">3/6</text>
+<rect x="481" y="150" width="145" height="15" fill="#F0F4F7" opacity="1"/>
+<text x="634" y="164" text-anchor="start" class="">NA</text>
+<text x="24" y="200" text-anchor="start" class="">Gemini · C3</text>
+<rect x="181" y="186" width="145" height="15" fill="#F0F4F7" opacity="1"/>
+<rect x="181" y="186" width="87.0" height="15" fill="#184976" opacity="1"/>
+<text x="334" y="200" text-anchor="start" class="">3/5</text>
+<rect x="481" y="186" width="145" height="15" fill="#F0F4F7" opacity="1"/>
+<rect x="481" y="186" width="145.0" height="15" fill="#188076" opacity="1"/>
+<text x="634" y="200" text-anchor="start" class="">2/2</text>
+<text x="24" y="236" text-anchor="start" class="">Gemini · C4</text>
+<rect x="181" y="222" width="145" height="15" fill="#F0F4F7" opacity="1"/>
+<rect x="181" y="222" width="145.0" height="15" fill="#184976" opacity="1"/>
+<text x="334" y="236" text-anchor="start" class="">7/7</text>
+<rect x="481" y="222" width="145" height="15" fill="#F0F4F7" opacity="1"/>
+<rect x="481" y="222" width="145.0" height="15" fill="#188076" opacity="1"/>
+<text x="634" y="236" text-anchor="start" class="">2/2</text>
+<text x="24" y="272" text-anchor="start" class="">Qwen · Todas</text>
+<rect x="181" y="258" width="145" height="15" fill="#F0F4F7" opacity="1"/>
+<rect x="181" y="258" width="126.08695652173913" height="15" fill="#184976" opacity="1"/>
+<text x="334" y="272" text-anchor="start" class="">20/23</text>
+<rect x="481" y="258" width="145" height="15" fill="#F0F4F7" opacity="1"/>
+<rect x="481" y="258" width="126.875" height="15" fill="#188076" opacity="1"/>
+<text x="634" y="272" text-anchor="start" class="">7/8</text>
+<text x="24" y="308" text-anchor="start" class="">Qwen · C1</text>
+<rect x="181" y="294" width="145" height="15" fill="#F0F4F7" opacity="1"/>
+<rect x="181" y="294" width="87.0" height="15" fill="#184976" opacity="1"/>
+<text x="334" y="308" text-anchor="start" class="">3/5</text>
+<rect x="481" y="294" width="145" height="15" fill="#F0F4F7" opacity="1"/>
+<rect x="481" y="294" width="145.0" height="15" fill="#188076" opacity="1"/>
+<text x="634" y="308" text-anchor="start" class="">1/1</text>
+<text x="24" y="344" text-anchor="start" class="">Qwen · C2</text>
+<rect x="181" y="330" width="145" height="15" fill="#F0F4F7" opacity="1"/>
+<rect x="181" y="330" width="120.83333333333334" height="15" fill="#184976" opacity="1"/>
+<text x="334" y="344" text-anchor="start" class="">5/6</text>
+<rect x="481" y="330" width="145" height="15" fill="#F0F4F7" opacity="1"/>
+<rect x="481" y="330" width="96.66666666666666" height="15" fill="#188076" opacity="1"/>
+<text x="634" y="344" text-anchor="start" class="">2/3</text>
+<text x="24" y="380" text-anchor="start" class="">Qwen · C3</text>
+<rect x="181" y="366" width="145" height="15" fill="#F0F4F7" opacity="1"/>
+<rect x="181" y="366" width="145.0" height="15" fill="#184976" opacity="1"/>
+<text x="334" y="380" text-anchor="start" class="">5/5</text>
+<rect x="481" y="366" width="145" height="15" fill="#F0F4F7" opacity="1"/>
+<rect x="481" y="366" width="145.0" height="15" fill="#188076" opacity="1"/>
+<text x="634" y="380" text-anchor="start" class="">1/1</text>
+<text x="24" y="416" text-anchor="start" class="">Qwen · C4</text>
+<rect x="181" y="402" width="145" height="15" fill="#F0F4F7" opacity="1"/>
+<rect x="181" y="402" width="145.0" height="15" fill="#184976" opacity="1"/>
+<text x="334" y="416" text-anchor="start" class="">7/7</text>
+<rect x="481" y="402" width="145" height="15" fill="#F0F4F7" opacity="1"/>
+<rect x="481" y="402" width="145.0" height="15" fill="#188076" opacity="1"/>
+<text x="634" y="416" text-anchor="start" class="">3/3</text>
+<text x="181" y="58" text-anchor="start" class="">Todos os válidos</text>
+<text x="481" y="58" text-anchor="start" class="">Válidos sem sinalização</text>
+<text x="24" y="452" text-anchor="start" class="">Mesma classe / pares comparáveis. Escala das barras de 0% a 100%.</text>
+</svg>
